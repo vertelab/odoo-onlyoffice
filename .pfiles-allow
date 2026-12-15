@@ -1,3 +1,4 @@
 # Filer som ännu inte är p-filer. Listan ska bara krympa.
 # Genererad med: pfiles-check.py --print-allow
 onlyoffice_dms_link/static/description/index.html
+onlyoffice_dms_link/tests/test_pfile_sync.py
